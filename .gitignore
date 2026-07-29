@@ -1,0 +1,27 @@
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local project data
+数据/
+素材/
+输出/
+文档/
+发布包/
+
+# Generated media
+*.mp4
+*.wav
+*.mp3
+
+# Archives and system files
+*.zip
+.DS_Store
+Thumbs.db
