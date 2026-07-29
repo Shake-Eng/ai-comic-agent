@@ -1,12 +1,22 @@
 # AI漫剧创作智能体
 
+[![Python CI](https://github.com/Shake-Eng/ai-comic-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Shake-Eng/ai-comic-agent/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/Shake-Eng/ai-comic-agent)](https://github.com/Shake-Eng/ai-comic-agent/releases/latest)
+[![Python](https://img.shields.io/badge/Python-3.12%20%7C%203.14-blue)](https://www.python.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Live%20Demo-red)](https://ai-comic-agent-demo.streamlit.app)
 ## 在线演示
 
-- 在线体验：[AI 漫剧创作智能体](https://ai-comic-agent-demo.streamlit.app)
-- 当前公开版本运行在安全演示模式，不会调用付费模型。
-- 完整本地版本支持分镜生成、角色参考图、视觉质检、AI配音和视频合成。
+[🚀 打开 Streamlit 在线演示](https://ai-comic-agent-demo.streamlit.app)
 
-> 输入原创故事，自动完成结构化分镜、角色记忆、漫画画面、视觉质检、配音、视频合成与流程决策。
+> 公开版本默认启用安全演示模式，不包含真实 API Key，
+> 所有可能产生模型费用的操作均已禁用。
+
+## 项目状态
+
+- ✅ GitHub Actions：Python 3.12 / 3.14 检查通过
+- ✅ Streamlit Community Cloud：部署完成
+- ✅ Release：v1.0.0
+- ✅ 敏感信息扫描：通过
 
 ## 当前作品
 
