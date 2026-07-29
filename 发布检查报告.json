@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-07-29T01:07:07+00:00",
+  "ready": true,
+  "source_files": 36,
+  "copied_python_files": 12,
+  "requirements": [
+    "imageio-ffmpeg==0.6.0",
+    "numpy==2.5.1",
+    "openai==2.49.0",
+    "Pillow==12.3.0",
+    "python-dotenv==1.2.2",
+    "requests==2.34.2",
+    "streamlit==1.60.0"
+  ],
+  "env_keys": [
+    "AI_API_KEY",
+    "AI_BASE_URL",
+    "AI_MODEL",
+    "CHARACTER_IMAGE_MODEL",
+    "DASHSCOPE_API_KEY",
+    "DASHSCOPE_BASE_URL",
+    "IMAGE_MODEL",
+    "IMAGE_PROVIDER",
+    "REFERENCE_IMAGE_MODEL",
+    "REFERENCE_IMAGE_SIZE",
+    "TTS_MODEL",
+    "TTS_PROVIDER",
+    "TTS_VOICE",
+    "VISION_QA_MODEL",
+    "VISION_QA_PASS_SCORE"
+  ],
+  "source_issues": [],
+  "public_issues": [],
+  "compile_errors": [],
+  "notes": [
+    "PRE-FLIGHT PASSED",
+    "Removed accidentally copied legacy backup directory and garbled filenames.",
+    "Added missing portfolio documents referenced by README.",
+    "Enabled service-layer DEMO_MODE guard; public default is true."
+  ],
+  "public_repo_dir": ".",
+  "zip_path": "AI漫剧_GitHub安全修正版_公开仓库.zip"
+}

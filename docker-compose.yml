@@ -1,0 +1,11 @@
+services:
+  ai-comic-agent:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      - ./runtime_data:/app/数据
+      - ./runtime_output:/app/输出
+    restart: unless-stopped

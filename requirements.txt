@@ -1,0 +1,7 @@
+imageio-ffmpeg==0.6.0
+numpy==2.5.1
+openai==2.49.0
+Pillow==12.3.0
+python-dotenv==1.2.2
+requests==2.34.2
+streamlit==1.60.0

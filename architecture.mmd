@@ -1,0 +1,19 @@
+flowchart TD
+    U[用户输入原创故事] --> W[编剧 Agent]
+    W --> S[分镜导演 Agent]
+    S --> C[角色记忆 Agent]
+    C --> I[视觉生成 Agent]
+    I --> Q[质量检查 Agent]
+    Q -->|通过| A[音频 Agent]
+    Q -->|重画| I
+    Q -->|人工复核| H[Human-in-the-loop]
+    H --> A
+    A --> V[剪辑 Agent]
+    V --> O[有声 MP4]
+    P[(数据/当前项目.json)] <--> D[流程导演 Agent]
+    D --> W
+    D --> C
+    D --> I
+    D --> Q
+    D --> A
+    D --> V
