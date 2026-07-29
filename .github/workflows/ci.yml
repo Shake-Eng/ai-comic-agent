@@ -12,16 +12,25 @@ permissions:
 
 jobs:
   quality-check:
+    name: Python ${{ matrix.python-version }}
     runs-on: ubuntu-latest
+
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.14"]
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
-      - name: Set up Python 3.12
-        uses: actions/setup-python@v5
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v6
         with:
-          python-version: "3.12"
+          python-version: ${{ matrix.python-version }}
+
+      - name: Display Python version
+        run: python --version
 
       - name: Show project files
         run: |
@@ -29,14 +38,7 @@ jobs:
           find . -maxdepth 3 -type f | sort
 
       - name: Check Python syntax
-        run: |
-          python -m compileall -q .
+        run: python -m compileall -q .
 
       - name: Run public-package preflight check
-        shell: bash
-        run: |
-          if [ -f "scripts/preflight_check.py" ]; then
-            python scripts/preflight_check.py
-          else
-            echo "scripts/preflight_check.py not found; syntax check completed."
-          fi
+        run: python scripts/preflight_check.py
